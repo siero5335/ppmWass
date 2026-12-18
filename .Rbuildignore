@@ -1,0 +1,11 @@
+^\.github$
+^\.claude$
+^data-raw$
+^docs$
+(^|/)\.DS_Store$
+^Rplots[.]pdf$
+^benchmark_output_main_tol15$
+^AGENTS[.]md$
+^LC_EXTENSION_HANDOFF_JA[.]md$
+^.*[.]Rcheck$
+(^|/)[.]Rhistory$
